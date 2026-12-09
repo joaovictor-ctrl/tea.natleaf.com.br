@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natleaf TEA | Acolhimento e ajuda sobre autismo</title>
+<meta name="description" content="Acolhimento, respostas claras, estudos explicados e uma comunidade para pessoas autistas, famílias e quem cuida.">
+<!-- Rascunho: retire a linha abaixo quando o site for ao ar -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7dba00">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>try{var p=JSON.parse(localStorage.getItem('tea-pref')||'{}');if(p.calmo)document.documentElement.classList.add('modo-calmo');if(p.texto)document.documentElement.classList.add(p.texto);}catch(e){}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="acess">
+  <div class="wrap">
+    <div class="acess-botoes" role="group" aria-label="Acessibilidade">
+      <button type="button" id="modo-calmo" aria-pressed="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        Modo calmo
+      </button>
+      <button type="button" id="texto-menos" aria-label="Diminuir o texto">A−</button>
+      <button type="button" id="texto-mais" aria-label="Aumentar o texto">A+</button>
+    </div>
+    <p>Conteúdo informativo, revisado por profissionais de saúde</p>
+  </div>
+</div>
+
+<header class="wrap topo">
+  <a class="marca" href="index.html">
+    <img src="assets/img/natleaf-logo.png" alt="Natleaf" width="182" height="36">
+    <span class="marca-divisor" aria-hidden="true"></span>
+    <span class="marca-tea">
+      <strong>
+        <svg width="30" height="18" viewBox="0 0 56 32" aria-hidden="true"><path d="M28 16C22 3 7 4 3 16 7 28 22 29 28 16z" fill="#7dba00"/><path d="M28 16C34 3 49 4 53 16 49 28 34 29 28 16z" fill="#4a611c"/><path d="M27 16Q16 12 7 16M29 16Q40 20 49 16" fill="none" stroke="#fbfcf7" stroke-width="2" stroke-linecap="round"/></svg>
+        TEA
+      </strong>
+      <small>acolhimento sobre autismo</small>
+    </span>
+  </a>
+  <nav class="menu" aria-label="Principal">
+    <a href="#quem-somos">Quem somos</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#estudos">Estudos e notícias</a>
+    <a href="brincadeiras.html">Brincadeiras</a>
+    <a class="botao botao-verde" href="#comunidade">Comunidade</a>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="wrap hero">
+  <div class="hero-texto">
+    <span class="selo">Autismo · TEA · para todas as idades</span>
+    <h1>Estamos aqui para acolher você e ajudar em cada passo.</h1>
+    <p>Informação clara, estudos explicados e uma comunidade que escuta, para pessoas autistas, famílias e quem cuida. Sem promessa milagrosa e sem julgamento.</p>
+    <div class="portas">
+      <a class="porta" href="#quem-somos">
+        <span class="porta-icone" style="background: var(--lilac-bg)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5b3fa0" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3.5 19c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><path d="M15 14.2c2.6-.4 4.8 1.2 5.5 4.3"/></svg></span>
+        <span><strong>Sou adulto</strong><span>Autista, familiar ou cuidador</span></span>
+      </a>
+      <a class="porta porta-crianca" href="brincadeiras.html">
+        <span class="porta-icone" style="background: var(--bg)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4a611c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
+        <span><strong>Sou criança</strong><span>Brincadeiras calmas, sem cadastro</span></span>
+      </a>
+    </div>
+  </div>
+  <div class="hero-foto">
+    <img class="simbolo-fundo" src="assets/img/natleaf-simbolo.png" alt="" aria-hidden="true">
+    <img class="foto" src="assets/img/topo-familia-rotina.webp" srcset="assets/img/topo-familia-rotina-800.webp 800w, assets/img/topo-familia-rotina.webp 1600w" sizes="(max-width: 900px) 92vw, 520px" alt="Mãe e filho organizam cartões de rotina visual na mesa da cozinha" width="1600" height="1200">
+    <div class="nota-flutuante">
+      <span class="porta-icone" style="width:44px;height:44px;border-radius:14px;background:var(--amber-bg)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8a5a00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="8" height="10" rx="2"/><rect x="13" y="5" width="8" height="10" rx="2"/><path d="M5 19h14"/></svg></span>
+      <span><b>Rotina visual</b><small>Cartões ajudam a prever o dia e trazem calma.</small></span>
+    </div>
+  </div>
+</section>
+
+<section id="quem-somos" class="secao secao-branca">
+  <div class="wrap quem">
+    <div class="quem-linha">
+      <div class="quem-foto">
+        <img src="assets/img/pai-filha-blocos.webp" srcset="assets/img/pai-filha-blocos-800.webp 800w, assets/img/pai-filha-blocos.webp 1600w" sizes="(max-width: 900px) 92vw, 520px" alt="Pai observa a filha enfileirar blocos coloridos no tapete da sala" loading="lazy">
+        <span class="legenda-foto">Observar sem pressa também é cuidado.</span>
+      </div>
+      <div class="quem-texto">
+        <span class="selo">Quem somos</span>
+        <h2 class="titulo-secao">Aqui, ninguém precisa caminhar sozinho.</h2>
+        <p>O Natleaf TEA é um espaço de acolhimento para pessoas autistas, famílias e quem cuida. Nasceu da convivência da Natleaf com famílias que chegavam cheias de dúvidas e com pouca gente para conversar.</p>
+        <p>Aqui você encontra informação clara, estudos explicados com honestidade e pessoas que entendem o que você vive. Do seu jeito e no seu tempo.</p>
+        <div class="assinatura"><img src="assets/img/natleaf-simbolo.png" alt="" aria-hidden="true">Com carinho, equipe Natleaf TEA</div>
+      </div>
+    </div>
+
+    <div class="cabeca-secao" style="gap:18px">
+      <h3 style="font-size:1.35rem">O que fazemos por você</h3>
+      <div class="cartoes">
+        <div class="cartao">
+          <span class="icone-org" style="background:var(--coral-bg);border-radius:50% 18% 50% 50%"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a6402a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+          <h4>Acolhemos</h4>
+          <p>Recebemos você do jeito que chegar: com diagnóstico, com uma suspeita ou só precisando desabafar.</p>
+        </div>
+        <div class="cartao">
+          <span class="icone-org" style="background:var(--lilac-bg);border-radius:18% 50% 50% 50%"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5b3fa0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5c3-1.5 6-1.5 9 1 3-2.5 6-2.5 9-1v14c-3-1.5-6-1.5-9 1-3-2.5-6-2.5-9-1z"/><path d="M12 6v14"/></svg></span>
+          <h4>Explicamos</h4>
+          <p>Traduzimos estudos, leis e direitos para uma linguagem simples, sempre com a fonte e a revisão de um profissional.</p>
+        </div>
+        <div class="cartao">
+          <span class="icone-org" style="background:var(--teal-bg);border-radius:50% 50% 18% 50%"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f6e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.4"/><path d="M3.5 19c.6-3.3 2.8-5.2 5.5-5.2s4.9 1.9 5.5 5.2"/><path d="M15 14.2c2.6-.4 4.8 1.2 5.5 4.3"/></svg></span>
+          <h4>Caminhamos junto</h4>
+          <p>Uma comunidade cuidada de perto, para trocar experiências sem julgamento.</p>
+        </div>
+        <div class="cartao">
+          <span class="icone-org" style="background:var(--amber-bg);border-radius:50% 50% 50% 18%"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8a5a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
+          <h4>Brincamos</h4>
+          <p>Brincadeiras calmas para as crianças, sem anúncio, sem cadastro e sem pressa.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="caminhos">
+      <div class="caminhos-texto">
+        <h3>Preparamos um caminho para cada momento</h3>
+        <p>Poucos passos, em linguagem simples, com o que fazer em seguida.</p>
+      </div>
+      <div class="caminhos-lista">
+        <a class="linha-link" href="#"><span class="ponto" style="background:#e3a83a"></span><strong>Para quem desconfia que o filho é autista</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#e07a5f"></span><strong>Para quem acabou de receber o diagnóstico</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#9b7fd1"></span><strong>Para adultos autistas</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#3fa79c"></span><strong>Para quem cuida e está cansado</strong><span class="seta" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" class="secao">
+  <div class="wrap duvidas">
+    <div class="duvidas-lista">
+      <h2 class="titulo-secao">Dúvidas, com resposta clara</h2>
+      <label class="busca-rotulo" for="busca">Busque por um assunto</label>
+      <div class="busca">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5d6755" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>
+        <input id="busca" type="search" placeholder="Por exemplo: CIPTEA, escola, plano de saúde" autocomplete="off">
+      </div>
+      <div class="perguntas" id="perguntas">
+        <details open>
+          <summary>Autismo tem cura?</summary>
+          <p>Autismo não é uma doença a ser curada. É um jeito diferente de o cérebro se desenvolver, que acompanha a pessoa a vida toda. O cuidado busca autonomia, comunicação e qualidade de vida.</p>
+          <p class="meta">Revisado por [NOME DO REVISOR] · [DATA]</p>
+        </details>
+        <details>
+          <summary>Vacina causa autismo?</summary>
+          <p>Não. Estudos com milhões de crianças, em vários países, não encontraram relação entre vacinas e autismo. O artigo de 1998 que levantou essa ideia foi retirado da revista por fraude.</p>
+          <p class="meta">Revisado por [NOME DO REVISOR] · [DATA]</p>
+        </details>
+        <details>
+          <summary>Canabidiol funciona no autismo?</summary>
+          <p>Ainda não há uma resposta definitiva. Alguns estudos pequenos mostram melhora em comportamento, sono e ansiedade em parte das crianças, mas a evidência é limitada e os resultados variam. O canabidiol não cura o autismo e não substitui as terapias. Só um médico pode avaliar se faz sentido em cada caso.</p>
+          <p class="meta">Revisado por [NOME DO REVISOR] · [DATA]</p>
+        </details>
+        <details>
+          <summary>Como pedir a CIPTEA?</summary>
+          <p>A Carteira de Identificação da Pessoa com Transtorno do Espectro Autista é pedida ao órgão do seu estado ou município responsável pelos direitos da pessoa com deficiência, com um relatório médico que informe o CID. Ela vale por 5 anos e garante prioridade de atendimento.</p>
+          <p class="meta">Revisado por [NOME DO REVISOR] · [DATA]</p>
+        </details>
+        <details>
+          <summary>O plano de saúde pode limitar as sessões de terapia?</summary>
+          <p>Desde 2022, as regras da ANS não permitem limitar o número de sessões de psicologia, fonoaudiologia, terapia ocupacional e fisioterapia quando há indicação médica. Se o plano negar, peça a negativa por escrito.</p>
+          <p class="meta">Revisado por [NOME DO REVISOR] · [DATA]</p>
+        </details>
+        <p class="sem-resultado" id="sem-resultado" hidden>Ainda não temos esse assunto aqui. Escreva para a equipe ao lado, que preparamos uma resposta.</p>
+      </div>
+    </div>
+    <aside class="apoio">
+      <img src="assets/img/familia-profissional-800.webp" alt="Casal conversa com uma profissional de saúde numa sala com plantas" loading="lazy">
+      <h3>Sua dúvida é bem-vinda</h3>
+      <p>Escreva para a equipe ou leve para a comunidade. Respondemos com calma, e o que é de saúde passa por um profissional antes de ir ao ar.</p>
+      <a class="botao botao-verde" href="#">Enviar minha dúvida</a>
+      <a class="botao botao-linha" href="#comunidade">Conversar na comunidade</a>
+    </aside>
+  </div>
+</section>
+
+<section id="estudos" class="secao secao-branca">
+  <div class="wrap">
+    <div class="blog-topo">
+      <div class="cabeca-secao">
+        <h2 class="titulo-secao">Informação, estudos e notícias</h2>
+        <p class="lead">Cada texto diz de onde veio e o quanto dá para confiar.</p>
+      </div>
+      <div class="filtros" role="group" aria-label="Filtrar textos">
+        <button type="button" class="t-tudo" data-filtro="tudo" aria-pressed="true">Tudo</button>
+        <button type="button" class="t-info" data-filtro="info" aria-pressed="false">Informação</button>
+        <button type="button" class="t-estudo" data-filtro="estudo" aria-pressed="false">Estudo</button>
+        <button type="button" class="t-caso" data-filtro="caso" aria-pressed="false">Caso público</button>
+        <button type="button" class="t-noticia" data-filtro="noticia" aria-pressed="false">Notícia</button>
+      </div>
+    </div>
+    <div class="posts">
+      <a class="post" href="#" data-tipo="estudo">
+        <div class="post-capa" style="background:var(--lilac-bg)"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" aria-hidden="true"><rect x="14" y="14" width="56" height="66" rx="8" fill="#fff" stroke="#9b7fd1" stroke-width="3"/><path d="M26 32h32M26 44h32M26 56h20" stroke="#9b7fd1" stroke-width="3" stroke-linecap="round"/><circle cx="82" cy="46" r="20" fill="#fbfcf7" stroke="#5b3fa0" stroke-width="3.5"/><path d="M96 60l12 12" stroke="#5b3fa0" stroke-width="4" stroke-linecap="round"/></svg></div>
+        <div class="post-corpo">
+          <span class="etiqueta t-estudo">Estudo</span>
+          <strong>Canabidiol e autismo: o que uma meta-análise de 2025 encontrou, e o que ainda falta saber</strong>
+          <small>Força da evidência <span class="forca" aria-hidden="true"><i class="cheio"></i><i></i><i></i></span> limitada</small>
+        </div>
+      </a>
+      <a class="post" href="#" data-tipo="noticia">
+        <div class="post-capa" style="background:var(--sky-bg)"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" aria-hidden="true"><rect x="24" y="10" width="72" height="70" rx="12" fill="#fff" stroke="#5b9bd5" stroke-width="3"/><circle cx="60" cy="38" r="12" stroke="#1d4a73" stroke-width="3"/><path d="M42 70c3-9 10-14 18-14s15 5 18 14" stroke="#1d4a73" stroke-width="3" stroke-linecap="round"/><path d="M84 20l14-8M88 32h14" stroke="#5b9bd5" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <div class="post-corpo">
+          <span class="etiqueta t-noticia">Notícia</span>
+          <strong>ECA Digital: o que mudou para crianças na internet desde março de 2026</strong>
+          <small>Atualizado em [DATA]</small>
+        </div>
+      </a>
+      <a class="post" href="#" data-tipo="info">
+        <div class="post-capa" style="background:#e5f3cf"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" aria-hidden="true"><rect x="20" y="16" width="80" height="54" rx="10" fill="#fff" stroke="#4a611c" stroke-width="3"/><circle cx="42" cy="40" r="10" stroke="#4a611c" stroke-width="3"/><path d="M60 34h28M60 46h20" stroke="#7dba00" stroke-width="3.5" stroke-linecap="round"/></svg></div>
+        <div class="post-corpo">
+          <span class="etiqueta t-info">Informação</span>
+          <strong>CIPTEA: como pedir a carteira de identificação da pessoa autista</strong>
+          <small>Guia passo a passo</small>
+        </div>
+      </a>
+      <a class="post" href="#" data-tipo="caso">
+        <div class="post-capa" style="background:var(--amber-bg)"><svg width="120" height="90" viewBox="0 0 120 90" fill="none" aria-hidden="true"><path d="M60 14v62M36 76h48" stroke="#8a5a00" stroke-width="3.5" stroke-linecap="round"/><path d="M28 28h64" stroke="#8a5a00" stroke-width="3.5" stroke-linecap="round"/><path d="M28 28l-12 26h24zM92 28L80 54h24z" fill="#fff" stroke="#e3a83a" stroke-width="3" stroke-linejoin="round"/></svg></div>
+        <div class="post-corpo">
+          <span class="etiqueta t-caso">Caso público</span>
+          <strong>[TÍTULO DO CASO PÚBLICO]</strong>
+          <small>Resumo com link para a fonte original</small>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <div class="faixa-brincar">
+      <div>
+        <span class="selo" style="background:var(--paper)">Para crianças</span>
+        <h2 class="titulo-secao">Brincadeiras calmas, no ritmo de cada criança</h2>
+        <p>Rotina visual, emoções, pares e respiração. Sem anúncio, sem cadastro, sem cronômetro e sem barulho alto.</p>
+        <a class="botao botao-verde" href="brincadeiras.html" style="align-self:flex-start">Ir para as brincadeiras</a>
+      </div>
+      <div class="mini-jogos">
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect x="4" y="8" width="16" height="20" rx="4" fill="#fbeccb" stroke="#e3a83a" stroke-width="2.5"/><rect x="24" y="8" width="16" height="20" rx="4" fill="#d6efeb" stroke="#3fa79c" stroke-width="2.5"/><path d="M8 36h28" stroke="#c9dbb0" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/></svg>Minha rotina</div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><circle cx="22" cy="22" r="17" fill="#fde4dc" stroke="#e07a5f" stroke-width="2.5"/><circle cx="16" cy="19" r="2" fill="#a6402a"/><circle cx="28" cy="19" r="2" fill="#a6402a"/><path d="M15 27c4 4 10 4 14 0" stroke="#a6402a" stroke-width="2.5" stroke-linecap="round"/></svg>Como estou?</div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect x="4" y="8" width="16" height="24" rx="4" fill="#e8e0f6" stroke="#9b7fd1" stroke-width="2.5"/><rect x="24" y="12" width="16" height="24" rx="4" fill="#e8e0f6" stroke="#9b7fd1" stroke-width="2.5"/><circle cx="12" cy="20" r="3" fill="#5b3fa0"/><circle cx="32" cy="24" r="3" fill="#5b3fa0"/></svg>Pares iguais</div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M6 24C14 10 30 10 38 24 30 38 14 38 6 24z" fill="#e5f3cf" stroke="#7dba00" stroke-width="2.5"/><path d="M10 24h24" stroke="#4a611c" stroke-width="2.5" stroke-linecap="round"/></svg>Respirar com a folha</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="comunidade" class="secao secao-branca">
+  <div class="wrap comunidade">
+    <div>
+      <h2 class="titulo-secao">Uma comunidade que cuida de quem cuida</h2>
+      <p class="lead">Salas por tema, só para maiores de 18 anos. Entre, leia e fale quando quiser.</p>
+      <div class="salas">
+        <a class="linha-link" href="#"><span class="ponto" style="background:#e3a83a"></span><strong>Diagnóstico recente</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#5b9bd5"></span><strong>Escola e inclusão</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#9b7fd1"></span><strong>Sono, comida e rotina</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#3fa79c"></span><strong>Adultos autistas</strong><span class="seta" aria-hidden="true">→</span></a>
+        <a class="linha-link" href="#"><span class="ponto" style="background:#e07a5f"></span><strong>Quem cuida também precisa de cuidado</strong><span class="seta" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="seguro">
+      <h3>Como mantemos o espaço seguro</h3>
+      <div class="passo"><span>1</span><p>Você escreve sua mensagem.</p></div>
+      <div class="passo"><span>2</span>
+        <div style="display:flex;flex-direction:column;gap:10px"><p>Uma IA lê antes de publicar e faz uma de três coisas:</p>
+          <div class="chips"><span style="border-color:#7dba00">Publica</span><span style="border-color:#e3a83a">Explica o bloqueio</span><span style="border-color:#5b9bd5">Chama uma pessoa</span></div>
+        </div>
+      </div>
+      <div class="passo"><span>3</span><p>Uma pessoa da equipe revisa os casos delicados e as denúncias.</p></div>
+      <div class="chips regras"><span>Sem venda</span><span>Sem dose ou receita</span><span>Sem foto de criança</span><span>Respeito sempre</span></div>
+      <a class="botao botao-verde" href="#" style="align-self:flex-start">Quero participar</a>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <svg width="96" height="56" viewBox="0 0 56 32" aria-hidden="true"><path d="M28 16C22 3 7 4 3 16 7 28 22 29 28 16z" fill="#7dba00"/><path d="M28 16C34 3 49 4 53 16 49 28 34 29 28 16z" fill="#4a611c"/><path d="M27 16Q16 12 7 16M29 16Q40 20 49 16" fill="none" stroke="#fbfcf7" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <blockquote>“Nada sobre nós sem nós.”</blockquote>
+  <p>O lema do movimento das pessoas com deficiência guia este espaço. Queremos construí-lo junto com pessoas autistas, famílias e profissionais.</p>
+  <a class="botao botao-linha" href="#">Quero colaborar</a>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape-col">
+      <img class="rodape-logo" src="assets/img/natleaf-logo-completo.png" alt="Natleaf" width="1000" height="250">
+      <span class="rodape-tea">TEA · acolhimento sobre autismo</span>
+      <p>Conteúdo informativo. Não substitui a avaliação de um profissional de saúde. Não vendemos nem indicamos tratamentos.</p>
+      <p>Se estiver difícil agora, o CVV atende de graça pelo 188. Em emergência, ligue 192 (SAMU).</p>
+    </div>
+    <div class="rodape-col">
+      <nav aria-label="Rodapé">
+        <a href="#quem-somos">Quem somos</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#estudos">Estudos e notícias</a>
+        <a href="#comunidade">Comunidade e regras</a>
+        <a href="#">Privacidade</a>
+      </nav>
+    </div>
+    <div class="rodape-col">
+      <span class="iniciativa"><img src="assets/img/natleaf-simbolo.png" alt="" aria-hidden="true">Uma iniciativa da Natleaf</span>
+      <a href="https://natleaf.com.br">natleaf.com.br</a>
+      <p>A área das crianças não tem rastreamento nem anúncios.</p>
+    </div>
+  </div>
+</footer>
+
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>try{new window.VLibras.Widget('https://vlibras.gov.br/app');}catch(e){}</script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
