@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prancha de conversa | TEA</title>
+<meta name="description" content="Prancha de conversa com botões que falam, para pessoas autistas que se comunicam sem usar a fala.">
+<!-- Rascunho: retire a linha abaixo quando o site for ao ar -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/conversar.css">
+</head>
+<body>
+
+<header class="wrap topo">
+  <a class="voltar" id="voltar" href="index.html"><span aria-hidden="true">←</span> Voltar</a>
+  <h1>
+    <svg width="34" height="34" viewBox="0 0 64 64" fill="none" stroke="#4a611c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14a6 6 0 0 1 6-6h36a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H26L14 52V42a6 6 0 0 1-6-6z"/></svg>
+    Prancha de conversa
+  </h1>
+  <button type="button" class="alternar" id="falar-ao-tocar" aria-pressed="true">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+    <span>Falar ao tocar: ligado</span>
+  </button>
+</header>
+
+<div class="frase" role="region" aria-label="Frase montada">
+  <div class="wrap">
+    <div class="tira" id="tira" aria-live="polite"></div>
+    <div class="acoes-frase">
+      <button type="button" class="falar" id="falar-frase">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19.5 5.5a9 9 0 0 1 0 13"/></svg>
+        Falar a frase
+      </button>
+      <button type="button" class="secundario" id="apagar">Apagar o último</button>
+      <button type="button" class="secundario" id="limpar">Limpar tudo</button>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="abas" role="tablist" aria-label="Grupos de palavras">
+    <button type="button" role="tab" aria-selected="true" data-grupo="essenciais">Essenciais</button>
+    <button type="button" role="tab" aria-selected="false" data-grupo="sinto">Como me sinto</button>
+    <button type="button" role="tab" aria-selected="false" data-grupo="preciso">Eu preciso</button>
+    <button type="button" role="tab" aria-selected="false" data-grupo="pessoas">Pessoas</button>
+  </div>
+  <div class="grade" id="grade" role="tabpanel"></div>
+  <noscript><p>A prancha precisa do JavaScript ligado no navegador.</p></noscript>
+
+  <div class="nota">
+    <p><strong>Para quem cuida:</strong> a prancha ajuda no dia a dia, mas não substitui o acompanhamento com fonoaudiólogo, que pode montar um sistema de comunicação sob medida.</p>
+    <p>A voz é a do próprio aparelho. Nada do que é tocado aqui é gravado ou enviado.</p>
+  </div>
+</main>
+
+<script src="assets/js/pictos.js"></script>
+<script>
+(function () {
+  var GRUPOS = {
+    essenciais: ['sim', 'nao', 'quero', 'naoquero', 'mais', 'acabou', 'ajuda', 'espera', 'parar', 'denovo'],
+    sinto: ['feliz', 'calmo', 'triste', 'bravo', 'medo', 'cansado', 'dor', 'barulho'],
+    preciso: ['agua', 'comer', 'banheiro', 'dormir', 'abraco', 'sozinho', 'sair', 'silencio'],
+    pessoas: ['eu', 'voce', 'mae', 'pai']
+  };
+  var grade = document.getElementById('grade');
+  var tira = document.getElementById('tira');
+  var falarAoTocar = true;
+  var frase = [];
+
+  // Voltar para a área certa
+  if (/de=criancas/.test(location.search)) document.getElementById('voltar').setAttribute('href', 'brincadeiras.html');
+
+  function montar(grupo) {
+    grade.innerHTML = GRUPOS[grupo].map(function (id) {
+      var c = PICTOS.cor(id);
+      return '<button type="button" class="botao-palavra" data-id="' + id + '" style="background:' + c[1] + '">' +
+        PICTOS.svg(id, 64) + '<span>' + PICTOS.rotulo(id) + '</span></button>';
+    }).join('');
+  }
+  function desenharTira() {
+    tira.innerHTML = frase.map(function (id) {
+      var c = PICTOS.cor(id);
+      return '<span class="mini" style="background:' + c[1] + '">' + PICTOS.svg(id, 36) + PICTOS.rotulo(id) + '</span>';
+    }).join('');
+  }
+  function textoDaFrase() {
+    return frase.map(function (id, i) { var t = PICTOS.rotulo(id); return i ? t.toLowerCase() : t; }).join(' ');
+  }
+
+  grade.addEventListener('click', function (e) {
+    var b = e.target.closest('.botao-palavra'); if (!b) return;
+    var id = b.getAttribute('data-id');
+    frase.push(id); desenharTira();
+    if (falarAoTocar) TEAvoz.falar(PICTOS.rotulo(id));
+  });
+  document.getElementById('falar-frase').addEventListener('click', function () { if (frase.length) TEAvoz.falar(textoDaFrase()); });
+  document.getElementById('apagar').addEventListener('click', function () { frase.pop(); desenharTira(); });
+  document.getElementById('limpar').addEventListener('click', function () { frase = []; desenharTira(); });
+
+  var alt = document.getElementById('falar-ao-tocar');
+  alt.addEventListener('click', function () {
+    falarAoTocar = !falarAoTocar;
+    alt.setAttribute('aria-pressed', falarAoTocar ? 'true' : 'false');
+    alt.querySelector('span').textContent = 'Falar ao tocar: ' + (falarAoTocar ? 'ligado' : 'desligado');
+  });
+
+  var abas = document.querySelectorAll('[data-grupo]');
+  abas.forEach(function (a) {
+    a.addEventListener('click', function () {
+      abas.forEach(function (x) { x.setAttribute('aria-selected', x === a ? 'true' : 'false'); });
+      montar(a.getAttribute('data-grupo'));
+    });
+  });
+  montar('essenciais');
+})();
+</script>
+</body>
+</html>

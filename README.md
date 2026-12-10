@@ -7,7 +7,8 @@ Site estático (HTML, CSS e um pouco de JavaScript), sem build e sem rastreament
 ## Páginas
 
 - `index.html`: home (quem somos, dúvidas, estudos e notícias, chamada das brincadeiras, comunidade, rodapé).
-- `brincadeiras.html`: área das crianças, sem marca e sem rastreamento. Para sair, é preciso segurar o botão "Área dos adultos" por 3 segundos.
+- `brincadeiras.html`: área das crianças, sem marca e sem rastreamento: Minha rotina (manhã, noite, dentista, cabelo, médico, festa e uma montada pela família, com impressão), Primeiro e depois, Esperar, Respirar com a folha e Como estou?. Para sair, é preciso segurar o botão "Área dos adultos" por 3 segundos.
+- `conversar.html`: prancha de conversa para quem se comunica sem falar. Botões que falam com a voz do próprio aparelho, frase montada, grupos (essenciais, sentimentos, necessidades, pessoas). Nada é gravado.
 
 ## Estrutura
 
@@ -15,6 +16,9 @@ Site estático (HTML, CSS e um pouco de JavaScript), sem build e sem rastreament
 assets/css/site.css           estilos da home
 assets/css/brincadeiras.css   estilos da área das crianças
 assets/js/site.js             modo calmo, tamanho do texto, busca nas dúvidas, filtro do blog, saída da área infantil
+assets/js/pictos.js           pictogramas próprios (desenhados do zero) e a voz do aparelho
+assets/js/brincadeiras.js     as brincadeiras
+assets/css/conversar.css      estilos da prancha de conversa
 assets/img/                   fotos, logo e símbolo da Natleaf, ícones
 ```
 
@@ -25,10 +29,11 @@ Abra `index.html` no navegador, ou rode `npx serve .` na pasta.
 ## O que já funciona
 
 - Modo calmo e tamanho do texto (ficam salvos no navegador da pessoa).
+- Prancha de conversa e as cinco brincadeiras.
 - Busca nas dúvidas e filtro por tipo de texto.
 - Botão de Libras (VLibras, do governo federal).
 
-O resto (enviar dúvida, comunidade, caminhos, posts) ainda é só layout.
+O resto (enviar dúvida, comunidade, caminhos, posts, cartilha) ainda é só layout.
 
 ## Antes de ir ao ar
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brincadeiras | TEA</title>
-<meta name="description" content="Brincadeiras calmas para crianças: rotina visual, emoções, pares, respiração, pintura e formas.">
+<meta name="description" content="Brincadeiras calmas para crianças: rotina visual, primeiro e depois, esperar, respirar, emoções e prancha de conversa.">
 <!-- Rascunho: retire a linha abaixo quando o site for ao ar -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
@@ -16,14 +16,14 @@
 <body>
 
 <header class="wrap topo">
-  <span class="titulo-area">
+  <a class="titulo-area" href="#inicio">
     <svg width="56" height="32" viewBox="0 0 56 32" aria-hidden="true"><path d="M28 16C22 3 7 4 3 16 7 28 22 29 28 16z" fill="#7dba00"/><path d="M28 16C34 3 49 4 53 16 49 28 34 29 28 16z" fill="#4a611c"/><path d="M27 16Q16 12 7 16M29 16Q40 20 49 16" fill="none" stroke="#f3f8ec" stroke-width="1.8" stroke-linecap="round"/></svg>
     Brincadeiras
-  </span>
+  </a>
   <div class="acoes">
-    <button type="button" class="som" aria-pressed="false">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9l4 6M21 9l-4 6"/></svg>
-      Som desligado
+    <button type="button" class="som" id="som" aria-pressed="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="onda" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="xis" d="M17 9l4 6M21 9l-4 6"/></svg>
+      <span>Som desligado</span>
     </button>
     <a class="sair" id="sair-adultos" href="index.html" aria-label="Área dos adultos: segure por 3 segundos">
       <span class="progresso"></span>
@@ -34,75 +34,128 @@
 </header>
 
 <main>
-<section class="wrap ola">
-  <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Folhinha, a amiga das brincadeiras, acenando">
-    <circle cx="75" cy="78" r="66" fill="#e5f3cf"/>
-    <path d="M30 92C30 52 58 26 112 22c4 50-22 86-66 90-9 1-16-8-16-20z" fill="#7dba00"/>
-    <path d="M44 104C60 82 78 62 104 34" stroke="#4a611c" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <circle cx="62" cy="66" r="6" fill="#14200d"/><circle cx="84" cy="62" r="6" fill="#14200d"/>
-    <circle cx="64" cy="64" r="2" fill="#fff"/><circle cx="86" cy="60" r="2" fill="#fff"/>
-    <path d="M62 82c7 7 17 6 23-2" stroke="#14200d" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <circle cx="52" cy="80" r="5" fill="#f2a08a" opacity=".8"/><circle cx="96" cy="74" r="5" fill="#f2a08a" opacity=".8"/>
-    <path d="M118 70c8-6 14-4 18 2" stroke="#4a611c" stroke-width="5" stroke-linecap="round" fill="none"/>
-  </svg>
-  <div>
-    <h1>Oi! Separamos brincadeiras calmas para você.</h1>
-    <p>Toque em um quadrado. Pode parar quando quiser.</p>
+<div id="inicio">
+  <section class="wrap ola">
+    <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Folhinha, a amiga das brincadeiras, acenando">
+      <circle cx="75" cy="78" r="66" fill="#e5f3cf"/>
+      <path d="M30 92C30 52 58 26 112 22c4 50-22 86-66 90-9 1-16-8-16-20z" fill="#7dba00"/>
+      <path d="M44 104C60 82 78 62 104 34" stroke="#4a611c" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="62" cy="66" r="6" fill="#14200d"/><circle cx="84" cy="62" r="6" fill="#14200d"/>
+      <circle cx="64" cy="64" r="2" fill="#fff"/><circle cx="86" cy="60" r="2" fill="#fff"/>
+      <path d="M62 82c7 7 17 6 23-2" stroke="#14200d" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="52" cy="80" r="5" fill="#f2a08a" opacity=".8"/><circle cx="96" cy="74" r="5" fill="#f2a08a" opacity=".8"/>
+      <path d="M118 70c8-6 14-4 18 2" stroke="#4a611c" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </svg>
+    <div>
+      <h1>Oi! Separamos brincadeiras calmas para você.</h1>
+      <p>Toque em um quadrado. Pode parar quando quiser.</p>
+    </div>
+  </section>
+
+  <nav class="wrap jogos" aria-label="Brincadeiras">
+    <a class="jogo" href="#rotina" style="background:#fbeccb"><span data-picto="acordar"></span><strong>Minha rotina</strong></a>
+    <a class="jogo" href="#primeiro" style="background:#d6efeb"><span class="dupla"><span data-picto="escovar"></span><span class="seta" aria-hidden="true">→</span><span data-picto="brincar"></span></span><strong>Primeiro e depois</strong></a>
+    <a class="jogo" href="#esperar" style="background:#e8e0f6"><span data-picto="espera"></span><strong>Esperar</strong></a>
+    <a class="jogo" href="#respirar" style="background:#e5f3cf"><span data-picto="respirar"></span><strong>Respirar com a folha</strong></a>
+    <a class="jogo" href="#sinto" style="background:#fde4dc"><span data-picto="feliz"></span><strong>Como estou?</strong></a>
+    <a class="jogo" href="conversar.html?de=criancas" style="background:#dceaf7"><span data-picto="conversar"></span><strong>Conversar com botões</strong></a>
+  </nav>
+</div>
+
+<!-- Minha rotina -->
+<section class="wrap palco" id="rotina" hidden>
+  <div class="cartaz">
+    <div class="cartaz-topo">
+      <a class="voltar-quadros" href="#inicio">← Quadrados</a>
+      <h2>Minha rotina: <span id="rotina-nome">Manhã</span></h2>
+      <button type="button" class="botao-claro" id="rotina-ouvir">Ouvir</button>
+    </div>
+    <div class="chips" role="group" aria-label="Escolher a rotina" id="rotina-modelos">
+      <button type="button" data-modelo="manha" aria-pressed="true">Manhã</button>
+      <button type="button" data-modelo="noite" aria-pressed="false">Noite</button>
+      <button type="button" data-modelo="dentista" aria-pressed="false">Dentista</button>
+      <button type="button" data-modelo="cabelo" aria-pressed="false">Cortar o cabelo</button>
+      <button type="button" data-modelo="medico" aria-pressed="false">Médico</button>
+      <button type="button" data-modelo="festa" aria-pressed="false">Festa</button>
+      <button type="button" data-modelo="minha" aria-pressed="false">A minha</button>
+    </div>
+    <ol class="passos" id="rotina-passos"></ol>
+    <p class="progresso-texto" id="rotina-progresso"></p>
+    <div class="editor" id="rotina-editor" hidden>
+      <span>Toque para colocar na rotina</span>
+      <div class="cartas" id="rotina-bandeja"></div>
+    </div>
+    <div class="linha-botoes">
+      <button type="button" class="botao-claro" id="rotina-recomecar">Recomeçar</button>
+      <button type="button" class="botao-claro" id="rotina-montar" hidden>Montar a minha</button>
+      <button type="button" class="botao-claro" id="rotina-imprimir">Imprimir</button>
+    </div>
   </div>
 </section>
 
-<section class="wrap jogos" aria-label="Brincadeiras">
-  <a class="jogo" href="#rotina" style="background:#fbeccb">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><rect x="6" y="8" width="38" height="46" rx="10" fill="#fff" stroke="#e3a83a" stroke-width="4"/><circle cx="25" cy="31" r="9" fill="#fbeccb" stroke="#e3a83a" stroke-width="4"/><rect x="52" y="8" width="38" height="46" rx="10" fill="#fff" stroke="#3fa79c" stroke-width="4"/><path d="M62 24c5-2 10-2 14 1 4-3 9-3 14-1" stroke="#3fa79c" stroke-width="4" stroke-linecap="round"/><path d="M12 70h72" stroke="#c99a3a" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/></svg>
-    <strong>Minha rotina</strong>
-  </a>
-  <a class="jogo" href="#" style="background:#fde4dc">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><circle cx="30" cy="40" r="24" fill="#fff" stroke="#e07a5f" stroke-width="4"/><circle cx="22" cy="35" r="3.5" fill="#a6402a"/><circle cx="38" cy="35" r="3.5" fill="#a6402a"/><path d="M20 48c6 6 14 6 20 0" stroke="#a6402a" stroke-width="4" stroke-linecap="round"/><circle cx="70" cy="40" r="20" fill="#fff" stroke="#9b7fd1" stroke-width="4"/><circle cx="64" cy="36" r="3" fill="#5b3fa0"/><circle cx="76" cy="36" r="3" fill="#5b3fa0"/><path d="M63 50c4-4 10-4 14 0" stroke="#5b3fa0" stroke-width="4" stroke-linecap="round"/></svg>
-    <strong>Como estou?</strong>
-  </a>
-  <a class="jogo" href="#" style="background:#e8e0f6">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><rect x="8" y="8" width="36" height="52" rx="10" fill="#fff" stroke="#9b7fd1" stroke-width="4" transform="rotate(-6 26 34)"/><rect x="52" y="12" width="36" height="52" rx="10" fill="#fff" stroke="#9b7fd1" stroke-width="4" transform="rotate(6 70 38)"/><path d="M26 26l2.6 5.4 6 .9-4.3 4.2 1 5.9L26 39.6l-5.3 2.8 1-5.9-4.3-4.2 6-.9z" fill="#e3a83a"/><path d="M70 30l2.6 5.4 6 .9-4.3 4.2 1 5.9L70 43.6l-5.3 2.8 1-5.9-4.3-4.2 6-.9z" fill="#e3a83a"/></svg>
-    <strong>Pares iguais</strong>
-  </a>
-  <a class="jogo" href="#" style="background:#e5f3cf">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><path d="M14 40C30 12 66 12 82 40 66 68 30 68 14 40z" fill="#7dba00"/><path d="M22 40h52" stroke="#4a611c" stroke-width="4" stroke-linecap="round"/><path d="M6 22c4-4 8-4 12 0M78 58c4 4 8 4 12 0" stroke="#3fa79c" stroke-width="4" stroke-linecap="round"/></svg>
-    <strong>Respirar com a folha</strong>
-  </a>
-  <a class="jogo" href="#" style="background:#dceaf7">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><path d="M18 62c10-30 26-44 52-50" stroke="#5b9bd5" stroke-width="6" stroke-linecap="round"/><path d="M60 8l16 16-8 8-16-16z" fill="#fff" stroke="#1d4a73" stroke-width="4" stroke-linejoin="round"/><circle cx="24" cy="66" r="7" fill="#e07a5f"/><circle cx="46" cy="62" r="6" fill="#e3a83a"/><circle cx="66" cy="66" r="7" fill="#7dba00"/></svg>
-    <strong>Pintar livre</strong>
-  </a>
-  <a class="jogo" href="#" style="background:#d6efeb">
-    <svg width="96" height="80" viewBox="0 0 96 80" fill="none" aria-hidden="true"><circle cx="22" cy="44" r="16" fill="#fff" stroke="#3fa79c" stroke-width="4"/><rect x="40" y="28" width="30" height="30" rx="6" fill="#fff" stroke="#e07a5f" stroke-width="4"/><path d="M84 26l10 32H74z" fill="#fff" stroke="#9b7fd1" stroke-width="4" stroke-linejoin="round"/></svg>
-    <strong>Encaixar formas</strong>
-  </a>
-</section>
-
-<section id="rotina" class="wrap">
-  <div class="rotina">
-    <div class="rotina-topo">
-      <h2>Minha rotina de manhã</h2>
-      <button type="button" class="som">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
-        Ouvir
-      </button>
+<!-- Primeiro e depois -->
+<section class="wrap palco" id="primeiro" hidden>
+  <div class="cartaz">
+    <div class="cartaz-topo">
+      <a class="voltar-quadros" href="#inicio">← Quadrados</a>
+      <h2>Primeiro e depois</h2>
+      <button type="button" class="botao-claro" id="pd-ouvir">Ouvir</button>
     </div>
-    <div class="casas">
-      <div class="casa" style="background:#fbeccb"><span class="num" style="color:#8a5a00">1</span><svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="13" fill="#fff" stroke="#e3a83a" stroke-width="4"/><path d="M32 6v8M32 50v8M6 32h8M50 32h8M13.6 13.6l5.6 5.6M44.8 44.8l5.6 5.6M50.4 13.6l-5.6 5.6M19.2 44.8l-5.6 5.6" stroke="#e3a83a" stroke-width="4" stroke-linecap="round"/></svg>Acordar</div>
-      <div class="casa" style="background:#d6efeb"><span class="num" style="color:#1f6e66">2</span><svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="26" y="10" width="12" height="44" rx="6" fill="#fff" stroke="#3fa79c" stroke-width="4" transform="rotate(30 32 32)"/><path d="M38 12l8-4M41 17l8-4M44 22l8-4" stroke="#3fa79c" stroke-width="4" stroke-linecap="round"/></svg>Escovar os dentes</div>
-      <div class="casa" style="background:#fde4dc"><span class="num" style="color:#a6402a">3</span><svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="34" r="22" fill="#fff" stroke="#e07a5f" stroke-width="4"/><circle cx="32" cy="34" r="11" stroke="#e07a5f" stroke-width="3.5"/></svg>Tomar café</div>
-      <div class="casa casa-vazia"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Coloque aqui</div>
+    <div class="pd">
+      <div class="pd-casa"><span class="pd-titulo">Primeiro</span><button type="button" class="pd-slot" id="pd-1">Escolha um cartão</button></div>
+      <span class="pd-seta" aria-hidden="true">→</span>
+      <div class="pd-casa"><span class="pd-titulo">Depois</span><button type="button" class="pd-slot" id="pd-2">Escolha um cartão</button></div>
     </div>
     <div class="bandeja">
-      <span>Escolha o próximo cartão</span>
-      <div class="cartas">
-        <button type="button" class="carta" style="border-color:#d6efeb"><svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 18c7-3 14-3 20 2 6-5 13-5 20-2v32c-7-3-14-3-20 2-6-5-13-5-20-2z" fill="#d6efeb" stroke="#3fa79c" stroke-width="4" stroke-linejoin="round"/><path d="M32 20v32" stroke="#3fa79c" stroke-width="4"/></svg>Escola</button>
-        <button type="button" class="carta" style="border-color:#e5f3cf"><svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="20" fill="#e5f3cf" stroke="#7dba00" stroke-width="4"/><path d="M14 26c12 6 24 6 36 0M14 38c12-6 24-6 36 0" stroke="#4a611c" stroke-width="3.5"/></svg>Brincar</button>
-        <button type="button" class="carta" style="border-color:#dceaf7"><svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 10c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30z" fill="#dceaf7" stroke="#5b9bd5" stroke-width="4" stroke-linejoin="round"/></svg>Banho</button>
-        <button type="button" class="carta" style="border-color:#e8e0f6"><svg width="44" height="44" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M42 12a20 20 0 1 0 10 30 16 16 0 0 1-10-30z" fill="#e8e0f6" stroke="#9b7fd1" stroke-width="4" stroke-linejoin="round"/></svg>Dormir</button>
-      </div>
+      <span>Escolha os cartões</span>
+      <div class="cartas" id="pd-bandeja"></div>
     </div>
-    <button type="button" class="pronto">Pronto!</button>
+  </div>
+</section>
+
+<!-- Esperar -->
+<section class="wrap palco" id="esperar" hidden>
+  <div class="cartaz">
+    <div class="cartaz-topo">
+      <a class="voltar-quadros" href="#inicio">← Quadrados</a>
+      <h2>Agora é hora de esperar</h2>
+      <button type="button" class="botao-claro" id="esp-ouvir">Ouvir</button>
+    </div>
+    <div class="esperar-faixa">
+      <span data-picto="espera" data-tam="96"></span>
+      <p>Esperar é difícil. Enquanto espera, você pode:</p>
+    </div>
+    <div class="cartas grandes" id="esp-opcoes"></div>
+  </div>
+</section>
+
+<!-- Respirar -->
+<section class="wrap palco" id="respirar" hidden>
+  <div class="cartaz centro">
+    <div class="cartaz-topo">
+      <a class="voltar-quadros" href="#inicio">← Quadrados</a>
+      <h2>Respirar com a folha</h2>
+      <span></span>
+    </div>
+    <svg class="folha-respira" id="folha" width="260" height="200" viewBox="0 0 96 80" aria-hidden="true"><path d="M14 40C30 12 66 12 82 40 66 68 30 68 14 40z" fill="#7dba00"/><path d="M22 40h52" stroke="#4a611c" stroke-width="4" stroke-linecap="round"/></svg>
+    <p class="respira-texto" id="respira-texto" aria-live="polite">Quando quiser, toque em começar.</p>
+    <button type="button" class="pronto" id="respira-botao">Começar</button>
+  </div>
+</section>
+
+<!-- Como estou -->
+<section class="wrap palco" id="sinto" hidden>
+  <div class="cartaz">
+    <div class="cartaz-topo">
+      <a class="voltar-quadros" href="#inicio">← Quadrados</a>
+      <h2>Como você está?</h2>
+      <span></span>
+    </div>
+    <div class="cartas grandes" id="sinto-rostos"></div>
+    <div class="resposta" id="sinto-resposta" hidden>
+      <p id="sinto-texto"></p>
+      <div class="cartas" id="sinto-ajuda"></div>
+    </div>
   </div>
 </section>
 </main>
@@ -117,6 +170,8 @@
 </div>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 <script>try{new window.VLibras.Widget('https://vlibras.gov.br/app');}catch(e){}</script>
+<script src="assets/js/pictos.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/brincadeiras.js"></script>
 </body>
 </html>

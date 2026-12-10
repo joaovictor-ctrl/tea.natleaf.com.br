@@ -1,0 +1,42 @@
+/* Prancha de conversa: botões grandes, cores calmas, para qualquer idade */
+:root { --bg: #fbfcf7; --ink: #14200d; --ink-2: #263510; --muted: #5d6755; --line: #d9e3c8; --soft: #e4ecd6; --green: #7dba00; --green-dark: #4a611c; --mint: #edf6df; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; line-height: 1.45; }
+:focus-visible { outline: 4px solid var(--green-dark); outline-offset: 3px; border-radius: 12px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.wrap { max-width: 1160px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+h1, h2 { font-family: "Montserrat", Arial, sans-serif; font-weight: 800; margin: 0; color: var(--ink-2); }
+button { font: inherit; cursor: pointer; }
+
+.topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
+.voltar { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--ink-2); text-decoration: none; font-weight: 700; }
+.topo h1 { font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
+.alternar { min-height: 48px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--ink-2); font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+.alternar[aria-pressed="true"] { background: var(--ink-2); color: #fff; border-color: var(--ink-2); }
+
+.frase { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 14px; border-bottom: 2px solid var(--soft); }
+.frase .wrap { display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch; }
+.tira { flex: 999 1 420px; min-height: 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px; border-radius: 24px; border: 3px dashed #c9dbb0; background: #fff; }
+.tira:empty::before { content: "Toque nos botões para montar o que quer dizer"; color: var(--muted); padding: 0 10px; }
+.tira .mini { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; border-radius: 14px; font-weight: 700; font-size: .85rem; text-align: center; }
+.acoes-frase { flex: 1 1 300px; display: flex; flex-wrap: wrap; gap: 10px; }
+.falar { flex: 1 1 100%; min-height: 56px; border: 0; border-radius: 999px; background: var(--green); color: var(--ink); font-family: "Montserrat", Arial, sans-serif; font-weight: 800; font-size: 1.15rem; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+.secundario { flex: 1 1 120px; min-height: 48px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--ink-2); font-weight: 700; }
+
+.abas { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 18px; padding-bottom: 12px; }
+.abas button { min-height: 48px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--ink-2); font-weight: 700; }
+.abas button[aria-selected="true"] { background: var(--ink-2); border-color: var(--ink-2); color: #fff; }
+
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; padding-bottom: 28px; }
+.botao-palavra { min-height: 150px; border-radius: 26px; border: 3px solid transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 14px 10px; font-family: "Montserrat", Arial, sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--ink); text-align: center; }
+.botao-palavra:hover { border-color: var(--ink-2); }
+.botao-palavra:active { transform: scale(.98); }
+
+.nota { padding-bottom: 40px; color: var(--muted); font-size: .95rem; display: flex; flex-direction: column; gap: 6px; }
+.nota strong { color: var(--ink-2); }
+
+@media (max-width: 640px) {
+  .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .botao-palavra { min-height: 130px; font-size: 1rem; }
+  .topo h1 { font-size: 1.3rem; }
+}

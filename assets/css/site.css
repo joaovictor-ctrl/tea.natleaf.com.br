@@ -217,3 +217,34 @@ p { margin: 0; }
   .quem-foto { min-height: 300px; }
   .marca img { height: 28px; }
 }
+
+/* prancha de conversa na home */
+.prancha { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.prancha-foto { flex: 1 1 420px; min-width: 0; }
+.prancha-foto img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 150px 32px 32px 32px; }
+.prancha-texto { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.prancha-texto > p { font-size: 1.1rem; color: var(--text); }
+.lista-check { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lista-check li { padding-left: 32px; position: relative; color: var(--text); }
+.lista-check li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--green); color: var(--ink); font-weight: 800; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+.nota-pequena { font-size: .9rem; color: var(--muted); }
+
+/* brincadeiras com foto */
+.brincar-foto { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.brincar-foto img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 32px 32px 120px 32px; }
+.chips-jogos { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips-jogos span { background: var(--paper); border-radius: 999px; padding: 6px 14px; font-family: var(--font-brand); font-weight: 700; font-size: .9rem; color: var(--ink-2); }
+
+/* cartilha e licença no blog */
+.cartilha { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; padding: 22px 26px; border-radius: 24px; background: var(--mint); }
+.cartilha > div { flex: 1 1 320px; min-width: 0; }
+.cartilha strong { font-family: var(--font-brand); font-weight: 800; font-size: 1.1rem; }
+.cartilha p { color: var(--text); }
+.cartilha .licenca { flex: 1 1 100%; font-size: .9rem; color: var(--muted); padding-top: 10px; border-top: 1.5px dashed #c9dbb0; }
+
+/* comunidade */
+.foto-comunidade { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 28px 28px 28px 120px; }
+.sem-censura { font-weight: 700; color: var(--green-dark); }
+.comunidade > .comunidade-extra { flex: 1 1 100%; display: flex; flex-direction: row; flex-wrap: wrap; gap: 12px; }
+.comunidade-extra .linha-link { flex: 1 1 320px; background: var(--bg); border-color: var(--line-soft); }
+.aviso-crise { flex: 1 1 100%; background: var(--sky-bg); color: var(--sky); border-radius: 18px; padding: 14px 18px; }
